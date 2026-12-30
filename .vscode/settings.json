@@ -11,5 +11,6 @@
         "statusBar.debuggingForeground": "#FFFBFB",
         "statusBar.noFolderBackground": "#610606",
         "statusBar.noFolderForeground": "#FFFBFB"
-    }
+    },
+    "cmake.sourceDirectory": "D:/programming/flutter_projects/android_project/personal_finance_app/windows"
 }
